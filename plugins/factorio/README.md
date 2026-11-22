@@ -17,6 +17,12 @@ the mod portal.
 - The features are **examples** of what a game and TouchDeck can do together. MIT license: feel free
   to build your own plugin or mod from it. **Suggestions are welcome.**
 
+![The page “Factorio”: status, research, speed, pause, save, power and evolution graphs](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/01-touchdeck-factorio.jpg)
+
+| Power | Production | UTLogistics |
+| --- | --- | --- |
+| ![Power by source and by building](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/02-touchdeck-strom.jpg) | ![8 production slots with graphs](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/03-touchdeck-produktion.jpg) | ![UTLogistics overview](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-1-touchdeck-uebersicht.jpg) |
+
 ## Setup
 
 1. **Install TouchDeck** (free):
