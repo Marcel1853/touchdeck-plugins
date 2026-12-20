@@ -74,6 +74,21 @@
       "author": "Marcel1853",
       "license": "MIT",
       "platforms": ["linux", "windows"]
+    },
+    {
+      "repo": "Marcel1853/touchdeck-plugins",
+      "path": "plugins/minecraft",
+      "name": {
+        "en": "Minecraft",
+        "de": "Minecraft"
+      },
+      "description": {
+        "en": "Minecraft on your buttons: FPS, RAM, CPU, TPS and ping live with graphs, players, durability, free slots and time; chat messages and commands with a fair play break; events for worn-out tools, full inventory, night and lag. Needs the NeoForge mod “TouchDeck Bridge” (separate download, see README). Advanced plugin (Python), with ready-made pages.",
+        "de": "Minecraft auf deinen Buttons: FPS, RAM, CPU, TPS und Ping live mit Graphen, Spieler, Haltbarkeit, freie Plätze und Uhrzeit; Chat-Nachrichten und Befehle mit Fairplay-Pause; Events für kaputtes Werkzeug, volles Inventar, Nacht und Ruckeln. Braucht die NeoForge-Mod „TouchDeck Bridge“ (eigener Download, siehe README). Erweitertes Plugin (Python), mit fertigen Seiten."
+      },
+      "author": "Marcel1853",
+      "license": "MIT",
+      "platforms": ["linux", "windows"]
     }
   ]
 }

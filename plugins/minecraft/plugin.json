@@ -1,0 +1,307 @@
+{
+  "id": "minecraft",
+  "name": "Minecraft",
+  "version": "0.5.0",
+  "author": "Marcel1853",
+  "license": "MIT",
+  "platforms": [
+    "linux",
+    "windows"
+  ],
+  "description": {
+    "de": "Minecraft-Status, Chat und Befehle. Braucht die Mod TouchDeck Bridge. Fairplay.",
+    "en": "Minecraft status, chat and commands. Needs the TouchDeck Bridge mod. Fair play."
+  },
+  "native": {
+    "command": [
+      "python3",
+      "plugin.py"
+    ]
+  },
+  "settings": [
+    {
+      "key": "host",
+      "label": {
+        "de": "Adresse von Minecraft",
+        "en": "Minecraft address"
+      },
+      "type": "text",
+      "default": "127.0.0.1"
+    },
+    {
+      "key": "port",
+      "label": {
+        "de": "Port",
+        "en": "Port"
+      },
+      "type": "number",
+      "default": 34210
+    },
+    {
+      "key": "password",
+      "label": {
+        "de": "Passwort (wie in der Mod)",
+        "en": "Password (as in the mod)"
+      },
+      "type": "password",
+      "default": ""
+    },
+    {
+      "key": "pause",
+      "label": {
+        "de": "Pause nach Chat oder Befehl (5–60 Sekunden)",
+        "en": "Break after chat or command (5–60 seconds)"
+      },
+      "type": "number",
+      "default": 10
+    },
+    {
+      "key": "language",
+      "label": {
+        "de": "Sprache: auto, de oder en",
+        "en": "Language: auto, de or en"
+      },
+      "type": "text",
+      "default": "auto"
+    }
+  ],
+  "actions": [
+    {
+      "id": "chat",
+      "label": {
+        "de": "Chat-Nachricht senden",
+        "en": "Send chat message"
+      },
+      "icon": "💬",
+      "fields": [
+        {
+          "key": "text",
+          "label": {
+            "de": "Text",
+            "en": "Text"
+          },
+          "type": "text",
+          "default": ""
+        }
+      ]
+    },
+    {
+      "id": "command",
+      "label": {
+        "de": "Befehl senden",
+        "en": "Send command"
+      },
+      "icon": "⌨️",
+      "fields": [
+        {
+          "key": "text",
+          "label": {
+            "de": "Text",
+            "en": "Text"
+          },
+          "type": "text",
+          "default": ""
+        }
+      ]
+    }
+  ],
+  "lives": [
+    {
+      "id": "status",
+      "label": {
+        "de": "Status",
+        "en": "Status"
+      }
+    },
+    {
+      "id": "server",
+      "label": {
+        "de": "Server",
+        "en": "Server"
+      }
+    },
+    {
+      "id": "players",
+      "label": {
+        "de": "Spieler online",
+        "en": "Players online"
+      }
+    },
+    {
+      "id": "ping",
+      "label": {
+        "de": "Ping",
+        "en": "Ping"
+      }
+    },
+    {
+      "id": "tps",
+      "label": {
+        "de": "Server-TPS",
+        "en": "Server TPS"
+      }
+    },
+    {
+      "id": "fps",
+      "label": {
+        "de": "FPS",
+        "en": "FPS"
+      }
+    },
+    {
+      "id": "ram",
+      "label": {
+        "de": "RAM",
+        "en": "RAM"
+      }
+    },
+    {
+      "id": "cpu",
+      "label": {
+        "de": "CPU",
+        "en": "CPU"
+      }
+    },
+    {
+      "id": "held",
+      "label": {
+        "de": "Werkzeug",
+        "en": "Held item"
+      }
+    },
+    {
+      "id": "armor",
+      "label": {
+        "de": "Rüstung",
+        "en": "Armor"
+      }
+    },
+    {
+      "id": "slots",
+      "label": {
+        "de": "Freie Plätze",
+        "en": "Free slots"
+      }
+    },
+    {
+      "id": "clock",
+      "label": {
+        "de": "Tag und Uhrzeit",
+        "en": "Day and time"
+      }
+    },
+    {
+      "id": "session",
+      "label": {
+        "de": "Spielzeit",
+        "en": "Session"
+      }
+    },
+    {
+      "id": "chatPause",
+      "label": {
+        "de": "Pause: Chat",
+        "en": "Break: chat"
+      }
+    },
+    {
+      "id": "commandPause",
+      "label": {
+        "de": "Pause: Befehle",
+        "en": "Break: commands"
+      }
+    }
+  ],
+  "triggers": [
+    {
+      "id": "connected",
+      "label": {
+        "de": "Minecraft verbunden",
+        "en": "Minecraft connected"
+      },
+      "icon": "🔌",
+      "fields": []
+    },
+    {
+      "id": "disconnected",
+      "label": {
+        "de": "Minecraft getrennt oder beendet",
+        "en": "Minecraft disconnected or closed"
+      },
+      "icon": "⛔",
+      "fields": []
+    },
+    {
+      "id": "joined",
+      "label": {
+        "de": "Welt oder Server betreten",
+        "en": "Joined a world or server"
+      },
+      "icon": "🚪",
+      "fields": []
+    },
+    {
+      "id": "left",
+      "label": {
+        "de": "Welt oder Server verlassen",
+        "en": "Left a world or server"
+      },
+      "icon": "👋",
+      "fields": []
+    },
+    {
+      "id": "tool_low",
+      "label": {
+        "de": "Werkzeug fast kaputt (15 % oder weniger)",
+        "en": "Held item almost broken (15 % or less)"
+      },
+      "icon": "⛏️",
+      "fields": []
+    },
+    {
+      "id": "armor_low",
+      "label": {
+        "de": "Rüstung fast kaputt (15 % oder weniger)",
+        "en": "Armor almost broken (15 % or less)"
+      },
+      "icon": "🛡️",
+      "fields": []
+    },
+    {
+      "id": "inventory_full",
+      "label": {
+        "de": "Inventar voll",
+        "en": "Inventory full"
+      },
+      "icon": "🎒",
+      "fields": []
+    },
+    {
+      "id": "night",
+      "label": {
+        "de": "Es wird Nacht",
+        "en": "Night begins"
+      },
+      "icon": "🌙",
+      "fields": []
+    },
+    {
+      "id": "day",
+      "label": {
+        "de": "Es wird Tag",
+        "en": "Day begins"
+      },
+      "icon": "☀️",
+      "fields": []
+    },
+    {
+      "id": "lag",
+      "label": {
+        "de": "Server ruckelt (unter 15 TPS seit 5 Sekunden)",
+        "en": "Server lags (below 15 TPS for 5 seconds)"
+      },
+      "icon": "🐌",
+      "fields": []
+    }
+  ]
+}
