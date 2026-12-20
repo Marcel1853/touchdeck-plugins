@@ -5,7 +5,7 @@
 **Erweitertes TouchDeck-Plugin** für Minecraft 26.3 mit NeoForge. Zeigt FPS, RAM, CPU, TPS, Ping, Haltbarkeit
 und mehr live auf deinen Buttons, mit Graphen, und sendet Chat-Nachrichten und Befehle.
 
-Es braucht die Mod **TouchDeck Bridge für Minecraft**:
+Es braucht die Mod **TouchDeck Bridge**:
 [Quelltext und Anleitung](https://github.com/Marcel1853/TouchDeck_Bridge_Minecraft/blob/main/README.de.md) ·
 [Download](https://github.com/Marcel1853/TouchDeck_Bridge_Minecraft/releases/latest)
 

@@ -20,7 +20,7 @@ the macro remote control for Linux. This repo contains:
 | [`plugins/rimworld`](plugins/rimworld) | advanced (Python) | RimWorld live on your buttons (date, speed, mood, research, threat …) and game control; needs the included mod “TouchDeck Bridge”, ready-made pages (MIT) |
 | [`plugins/timberborn`](plugins/timberborn) | advanced (Python) | Timberborn live on your buttons (weather countdown, beavers, homeless, supplies, notification history, alerts …) and game control; needs the included mod “TouchDeck Bridge”, also from a second PC, ready-made pages (MIT) |
 | [`plugins/captain-of-industry`](plugins/captain-of-industry) | advanced (Python) | Captain of Industry live on your buttons (power, computing, unity, missing workers, food, research, pinned products, alerts, history …) and game control; needs the included mod “TouchDeck Bridge”, also from a second PC, ready-made pages (MIT) |
-| [`plugins/minecraft`](plugins/minecraft) | advanced (Python) | Minecraft live on your buttons (FPS, RAM, CPU, TPS and ping with graphs, players, durability, free slots …), chat and commands with a fair play break; needs the NeoForge mod [TouchDeck Bridge for Minecraft](https://github.com/Marcel1853/TouchDeck_Bridge_Minecraft), ready-made pages (MIT) |
+| [`plugins/minecraft`](plugins/minecraft) | advanced (Python) | Minecraft live on your buttons (FPS, RAM, CPU, TPS and ping with graphs, players, durability, free slots …), chat and commands with a fair play break; needs the NeoForge mod [TouchDeck Bridge](https://github.com/Marcel1853/TouchDeck_Bridge_Minecraft), ready-made pages (MIT) |
 
 Install them from the marketplace in TouchDeck. Each plugin has its own license (see its folder).
 
