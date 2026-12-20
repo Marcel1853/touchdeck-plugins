@@ -59,6 +59,19 @@ Ruckeln. Keins wechselt die Seite. Was du nicht brauchst, schaltest du aus.
 `MC.cpu`, `MC.held`, `MC.armor`, `MC.slots`, `MC.clock`, `MC.session` sowie `MC.chatPause` und `MC.commandPause`
 (Restzeit in Sekunden, 0 = frei; daran hängt die Sperre).
 
+## Updates
+
+Bringt ein Plugin-Update neue Fassungen der fertigen Seiten mit, fragt TouchDeck auf der Plugin-Karte nach:
+
+- **Ersetzen** tauscht deine importierten Minecraft-Seiten gegen die neuen. Eigene Änderungen daran gehen verloren,
+  also schreib dir vorher deine Chat-Texte und Befehle ab.
+- **Zusätzlich importieren** legt die neuen Seiten neben die alten.
+- **Behalten** lässt alles, wie es ist, und fragt nicht wieder.
+
+Werte und fertige Events werden dabei **nicht** überschrieben: Vorhandene bleiben, nur neue kommen dazu. Steht in den
+Änderungen eines Updates, dass sich Werte oder Events geändert haben, lösche vorher den Ordner „Minecraft“ unter
+*Werte* und unter *Events*, dann ersetze die Seiten.
+
 ## Einstellungen
 
 | Einstellung | Standard |

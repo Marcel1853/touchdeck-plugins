@@ -59,6 +59,19 @@ None of them switches the page. Turn off what you do not need.
 `MC.cpu`, `MC.held`, `MC.armor`, `MC.slots`, `MC.clock`, `MC.session`, and `MC.chatPause` and `MC.commandPause`
 (seconds left, 0 = free; the lock depends on them).
 
+## Updates
+
+When a plugin update brings new versions of the ready-made pages, TouchDeck asks on the plugin card:
+
+- **Replace** swaps your imported Minecraft pages for the new ones. Your own changes to them are lost, so note
+  your chat texts and commands first.
+- **Import additionally** puts the new pages next to the old ones.
+- **Keep** leaves everything as it is and does not ask again.
+
+Values and ready-made events are **not** overwritten: existing ones stay, only new ones are added. If the notes of an
+update say that values or events have changed, first delete the folder "Minecraft" under *Values* and under
+*Events*, then replace the pages.
+
 ## Settings
 
 | Setting | Default |
