@@ -41,6 +41,8 @@ Colours: the status is green while connected, the clock turns blue at night. Red
 - After a chat message or a command, TouchDeck returns to the main page. The folder you used stays locked for
   10 seconds and counts down (plugin setting, 5 to 60 seconds). Chat and commands count separately.
 - Chat and commands work by button press only, never from events.
+- **Server owners** can switch off chat, commands and displays by installing the mod on the server:
+  [guide](https://github.com/Marcel1853/TouchDeck_Bridge_Minecraft#for-server-owners).
 - Every server has its own rules. If you are not sure, ask first.
 
 ## Triggers, events and values

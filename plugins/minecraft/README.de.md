@@ -41,6 +41,8 @@ Farben: Der Status ist grün, solange die Verbindung steht, die Uhr wird nachts 
 - Nach einer Chat-Nachricht oder einem Befehl geht TouchDeck zurück zur Hauptseite. Der benutzte Ordner bleibt
   10 Sekunden gesperrt und zählt herunter (Plugin-Einstellung, 5 bis 60 Sekunden). Chat und Befehle zählen getrennt.
 - Chat und Befehle gehen nur per Tastendruck, nie aus Events.
+- **Server-Betreiber** können Chat, Befehle und Anzeigen abschalten, indem sie die Mod auf dem Server installieren:
+  [Anleitung](https://github.com/Marcel1853/TouchDeck_Bridge_Minecraft/blob/main/README.de.md#für-server-betreiber).
 - Jeder Server hat eigene Regeln. Wenn du nicht sicher bist, frag vorher nach.
 
 ## Auslöser, Events und Werte
